@@ -1,171 +1,364 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <title>My Portofolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AndalAI - Solusi Chat Dokumen Enterprise yang Aman</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .text-brand { color: #FF6B00; }
+        .bg-brand { background-color: #FF6B00; }
+        .border-brand { border-color: #FF6B00; }
+        
+        /* Chat Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        .delay-1 { animation-delay: 0.5s; }
+        .delay-2 { animation-delay: 2s; }
+        .delay-3 { animation-delay: 3.5s; }
 
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-      <script src="https://cdn.jsdelivr.net/npm/html5shiv@3.7.3/dist/html5shiv.min.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/respond.js@1.4.2/dest/respond.min.js"></script>
-    <![endif]-->
+        /* Seamless UI Demo Styling */
+        .ui-demo-container {
+            background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
 </head>
+<body class="bg-white text-gray-900">
 
-<body>
-    <!-- jumbotron -->
-    <div class="jumbotron text-center">
-        <img src="img/main.png" alt="" class="img-circle">
-        <h1>Muhammad Rizky Al-Aziz</h1>
-        <p>Informatic Student | Web Development Enthusiast | IT Explorer</p>
-    </div>
-    <!-- akhir jumbroton -->
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-brand rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">A</span>
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight">Andal<span class="text-brand">AI</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-10 text-sm font-semibold text-gray-600">
+                <a href="#fitur" class="hover:text-brand transition">Fitur</a>
+                <a href="#keamanan" class="hover:text-brand transition">Keamanan</a>
+                <a href="#harga" class="hover:text-brand transition">Harga</a>
+            </div>
 
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-sm font-semibold text-gray-600 hover:text-brand transition">Masuk</a>
+                <a href="#" class="bg-brand text-white px-6 py-2.5 rounded-full text-sm font-bold hover:shadow-lg hover:shadow-orange-500/30 transition-all">Coba Gratis</a>
+            </div>
+        </div>
+    </nav>
 
-    <!-- about -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-12">
-                    <h2 class="text-center">About</h2>
-                    <hr>
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- Sisi Kiri: Konten Strategis -->
+            <div class="z-10">
+                <h1 class="text-5xl lg:text-6xl font-extrabold leading-[1.1] text-gray-900 mb-6">
+                    Bicara dengan Data Perusahaan Anda <span class="text-brand text-gradient">Secara Aman.</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-10 leading-relaxed max-w-lg">
+                    Cari informasi, analisis dokumen, dan dapatkan jawaban instan dari basis data internal Anda dengan keamanan tingkat enterprise.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-brand text-white px-8 py-4 rounded-xl text-lg font-bold hover:scale-105 transition-transform shadow-xl shadow-orange-500/20">
+                        Mulai Demo Gratis
+                    </button>
+                    <button class="bg-white border-2 border-gray-100 text-gray-700 px-8 py-4 rounded-xl text-lg font-bold hover:bg-gray-50 transition">
+                        Hubungi Sales
+                    </button>
+                </div>
+                <div class="mt-8 flex items-center space-x-4 text-sm text-gray-500">
+                    <div class="flex -space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-blue-100 border-2 border-white flex items-center justify-center text-[10px] font-bold">JD</div>
+                        <div class="w-8 h-8 rounded-full bg-orange-100 border-2 border-white flex items-center justify-center text-[10px] font-bold">AS</div>
+                        <div class="w-8 h-8 rounded-full bg-green-100 border-2 border-white flex items-center justify-center text-[10px] font-bold">MK</div>
+                    </div>
+                    <p>Dipercaya oleh 500+ tim operasional di Indonesia</p>
                 </div>
             </div>
 
-            <div class="row text-justify">
-                <div class="col-sm-5 col-sm-offset-1">
-                    <p>Saya adalah mahasiswa Informatika di Institut Teknologi Sains & Kesehatan RS dr. Soepraoen, yang
-                        saat ini aktif menempuh studi sambil bekerja sebagai Casual Frontliner di PT Zona Karya
-                        Nusantara. Sebelumnya, saya memiliki pengalaman di industri F&B dan hiburan sebagai Frontliner
-                        di CGV Cinema, di mana saya terbiasa menangani layanan pelanggan, penjualan tiket, serta
-                        manajemen stok produk. </p>
+            <!-- Sisi Kanan: Seamless UI Demo -->
+            <div class="relative">
+                <div class="ui-demo-container rounded-3xl shadow-2xl p-8 border border-gray-100 min-h-[450px] flex flex-col justify-end space-y-6">
+                    
+                    <!-- Bubble User (Animasi) -->
+                    <div class="flex justify-end opacity-0 animate-fade-in delay-1">
+                        <div class="bg-gray-100 text-gray-800 p-4 rounded-2xl rounded-tr-none max-w-[80%] text-sm font-medium">
+                            "Apa kebijakan cuti tahunan untuk karyawan baru di tahun 2024?"
+                        </div>
+                    </div>
+
+                    <!-- Bubble AI (Animasi) -->
+                    <div class="flex justify-start opacity-0 animate-fade-in delay-2">
+                        <div class="bg-white border border-orange-100 p-5 rounded-2xl rounded-tl-none shadow-sm max-w-[90%] space-y-3">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <div class="w-5 h-5 bg-brand rounded flex items-center justify-center text-[10px] text-white font-bold">A</div>
+                                <span class="text-xs font-bold text-gray-400">AndalAI Assistant</span>
+                            </div>
+                            <p class="text-sm text-gray-700 leading-relaxed">
+                                Berdasarkan dokumen perusahaan, karyawan baru berhak mendapatkan **12 hari cuti tahunan** setelah masa percobaan 3 bulan selesai.
+                            </p>
+                            
+                            <!-- Citations (Kutipan) -->
+                            <div class="pt-3 border-t border-gray-50">
+                                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-2">Sumber Verifikasi:</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <div class="flex items-center space-x-2 bg-orange-50 text-brand px-3 py-1.5 rounded-lg border border-orange-100 cursor-pointer hover:bg-orange-100 transition">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                        <span class="text-xs font-bold">Buku_Panduan_SDM_2024.pdf</span>
+                                    </div>
+                                </div>
+                                <p class="mt-2 text-[11px] text-gray-500 italic">"...karyawan yang telah melewati masa probasi selama 90 hari kalender berhak mengajukan cuti tahunan prorata..."</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Input Bar Mockup -->
+                    <div class="pt-4 opacity-0 animate-fade-in delay-3">
+                        <div class="bg-white border border-gray-200 rounded-xl p-3 flex items-center justify-between">
+                            <span class="text-sm text-gray-400 px-2">Tanyakan dokumen lainnya...</span>
+                            <div class="bg-brand p-2 rounded-lg text-white">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="col-sm-5">
-                    <p>Saya memiliki ketertarikan dalam Web Development, khususnya sebagai Frontend Developer. Memiliki
-                        pengalaman dalam membangun tampilan antarmuka yang responsif dan user-friendly menggunakan HTML,
-                        CSS, JavaScript, serta memiliki keterampilan dalam UI/UX Design menggunakan Figma. serta
-                        memiliki
-                        kemampuan dalam analisis dan pemecahan masalah yang berkaitan dengan Sistem Informasi. </p>
+                
+                <!-- Dekorasi -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-orange-100 rounded-full blur-3xl opacity-50"></div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-orange-50 rounded-full blur-3xl opacity-50"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="py-12 border-y border-gray-50 bg-gray-50/30">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-8">Kepatuhan Keamanan & Kepercayaan</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 grayscale opacity-60">
+                <span class="text-2xl font-black italic">ISO 27001</span>
+                <span class="text-2xl font-black italic">GDPR READY</span>
+                <span class="text-2xl font-black italic">SOC2 TYPE II</span>
+                <span class="text-2xl font-black italic">HIPAA</span>
+                <span class="text-2xl font-black italic">AES-256</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Utama -->
+    <section id="fitur" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Fitur Utama untuk Skala Enterprise</h2>
+                <p class="text-lg text-gray-600">Dirancang untuk menangani jutaan dokumen dengan akurasi yang tidak tertandingi.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-3xl border border-gray-100 hover:shadow-2xl hover:shadow-orange-500/5 transition group">
+                    <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand transition-colors">
+                        <svg class="w-7 h-7 text-brand group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Smart Indexing</h3>
+                    <p class="text-gray-600 leading-relaxed">Indeks ribuan dokumen PDF, Docx, dan Excel dalam hitungan menit tanpa ribet.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 rounded-3xl border border-gray-100 hover:shadow-2xl hover:shadow-orange-500/5 transition group">
+                    <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand transition-colors">
+                        <svg class="w-7 h-7 text-brand group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Contextual Chat</h3>
+                    <p class="text-gray-600 leading-relaxed">AI kami memahami konteks perusahaan Anda, bukan sekadar kata kunci.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 rounded-3xl border border-gray-100 hover:shadow-2xl hover:shadow-orange-500/5 transition group">
+                    <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand transition-colors">
+                        <svg class="w-7 h-7 text-brand group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Secure Storage</h3>
+                    <p class="text-gray-600 leading-relaxed">Data Anda tetap menjadi milik Anda. Terenkripsi dan tidak digunakan untuk melatih model publik.</p>
                 </div>
             </div>
         </div>
     </section>
-    <!-- akhir about -->
 
-    <!-- portofolio -->
-
-    <section class="portofolio" id="portofolio">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-12 text-center">
-                    <h2>Portofolio</h2>
-                    <hr>
+    <!-- Security Focus -->
+    <section id="keamanan" class="py-24 bg-gray-900 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-brand font-bold uppercase tracking-widest text-sm mb-4 block">Privasi Tanpa Kompromi</span>
+                <h2 class="text-4xl font-extrabold mb-8">Data Bisnis Anda Terlindungi Secara Maksimal</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 h-6 bg-green-500 rounded-full flex-shrink-0 flex items-center justify-center text-white">✓</div>
+                        <div>
+                            <h4 class="font-bold text-lg">Enkripsi End-to-End</h4>
+                            <p class="text-gray-400">Semua file yang diunggah dienkripsi dengan standar AES-256 tingkat militer.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 h-6 bg-green-500 rounded-full flex-shrink-0 flex items-center justify-center text-white">✓</div>
+                        <div>
+                            <h4 class="font-bold text-lg">Model AI Terisolasi</h4>
+                            <p class="text-gray-400">Instance AI khusus untuk setiap klien untuk mencegah kebocoran data antar perusahaan.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 h-6 bg-green-500 rounded-full flex-shrink-0 flex items-center justify-center text-white">✓</div>
+                        <div>
+                            <h4 class="font-bold text-lg">Kepatuhan Regulasi</h4>
+                            <p class="text-gray-400">Sepenuhnya patuh dengan kebijakan perlindungan data pribadi nasional dan internasional.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-sm-4">
-                    <a href="" class="thumbnail">
-                        <img src="img/portofolio/1.png" alt="">
-                    </a>
+            <div class="relative">
+                <div class="bg-gray-800 rounded-3xl p-8 border border-gray-700 shadow-2xl">
+                    <pre class="text-xs text-brand/70 font-mono overflow-hidden">
+{
+  "security_protocol": "ENTERPRISE_SHIELD",
+  "encryption": "AES_256_GCM",
+  "data_residency": "Indonesia",
+  "isolated_tenant": true,
+  "audit_logging": "ENABLED",
+  "status": "SECURED"
+}
+                    </pre>
                 </div>
-                <div class="col-sm-4">
-                    <a href="" class="thumbnail">
-                        <img src="img/portofolio/2.png" alt="">
-                    </a>
+                <div class="absolute -bottom-6 -right-6 bg-brand text-white p-6 rounded-2xl font-bold shadow-xl">
+                    99.9% Uptime SLA
                 </div>
-                <div class="col-sm-4">
-                    <a href="" class="thumbnail">
-                        <img src="img/portofolio/3.png" alt="">
-                    </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="harga" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Investasi untuk Efisiensi Tim</h2>
+                <p class="text-lg text-gray-600">Pilih paket yang sesuai dengan kebutuhan pertumbuhan bisnis Anda.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Starter -->
+                <div class="p-10 rounded-3xl border border-gray-100 flex flex-col">
+                    <h3 class="text-xl font-bold mb-2">Starter</h3>
+                    <p class="text-gray-500 text-sm mb-6">Untuk tim kecil yang baru mulai.</p>
+                    <div class="mb-8">
+                        <span class="text-4xl font-black">Rp 0</span>
+                        <span class="text-gray-400 text-sm">/bulan</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow text-sm text-gray-600">
+                        <li class="flex items-center space-x-3"><span>✓</span> <span>Hingga 50 dokumen</span></li>
+                        <li class="flex items-center space-x-3"><span>✓</span> <span>1 User admin</span></li>
+                        <li class="flex items-center space-x-3 text-gray-300"><span>✕</span> <span>API Access</span></li>
+                    </ul>
+                    <button class="w-full py-4 border-2 border-gray-100 rounded-xl font-bold hover:bg-gray-50 transition">Pilih Paket</button>
                 </div>
-                <div class="col-sm-4">
-                    <a href="" class="thumbnail">
-                        <img src="img/portofolio/4.png" alt="">
-                    </a>
+                
+                <!-- Pro -->
+                <div class="p-10 rounded-3xl border-2 border-brand shadow-2xl shadow-orange-500/10 flex flex-col relative scale-105 bg-white">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand text-white px-4 py-1 rounded-full text-xs font-bold uppercase">Terpopuler</div>
+                    <h3 class="text-xl font-bold mb-2 text-brand">Professional</h3>
+                    <p class="text-gray-500 text-sm mb-6">Untuk tim yang berkembang pesat.</p>
+                    <div class="mb-8">
+                        <span class="text-4xl font-black">Rp 2.5jt</span>
+                        <span class="text-gray-400 text-sm">/bulan</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow text-sm text-gray-600">
+                        <li class="flex items-center space-x-3"><span class="text-brand">✓</span> <span>Hingga 5,000 dokumen</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-brand">✓</span> <span>10 User tim</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-brand">✓</span> <span>Chatbot Integration</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-brand">✓</span> <span>Dukungan Email Prioritas</span></li>
+                    </ul>
+                    <button class="w-full py-4 bg-brand text-white rounded-xl font-bold hover:shadow-lg transition">Mulai Sekarang</button>
                 </div>
-                <div class="col-sm-4">
-                    <a href="" class="thumbnail">
-                        <img src="img/portofolio/5.png" alt="">
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="" class="thumbnail">
-                        <img src="img/portofolio/6.png" alt="">
-                    </a>
+                
+                <!-- Enterprise -->
+                <div class="p-10 rounded-3xl border border-gray-100 flex flex-col bg-gray-50">
+                    <h3 class="text-xl font-bold mb-2">Enterprise</h3>
+                    <p class="text-gray-500 text-sm mb-6">Keamanan & integrasi kustom.</p>
+                    <div class="mb-8">
+                        <span class="text-2xl font-black italic">Hubungi Kami</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow text-sm text-gray-600">
+                        <li class="flex items-center space-x-3"><span class="text-gray-400">✓</span> <span>Dokumen tidak terbatas</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-gray-400">✓</span> <span>Single Sign-On (SSO)</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-gray-400">✓</span> <span>Dedicated Server</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-gray-400">✓</span> <span>Manajer Akun Khusus</span></li>
+                    </ul>
+                    <button class="w-full py-4 bg-gray-900 text-white rounded-xl font-bold hover:bg-black transition">Jadwalkan Demo</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- akhir portofolio -->
-
-    <!-- contact -->
-    <section class="contat" id="contact">
-        <div class="container">
-
-            <div class="row">
-                <div class="col-sm-12 text-center">
-                    <h2>Contact</h2>
-                    <hr>
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-20 pb-10 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-16">
+                <div class="col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-brand rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">A</span>
+                        </div>
+                        <span class="text-2xl font-extrabold">Andal<span class="text-brand">AI</span></span>
+                    </div>
+                    <p class="text-gray-500 max-w-xs leading-relaxed">
+                        Membangun masa depan kerja di Indonesia dengan kecerdasan buatan yang aman dan andal.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Produk</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-brand transition">Fitur</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Integrasi</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Update Terbaru</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Perusahaan</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-brand transition">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Karir</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Legal</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-brand transition">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Ketentuan Layanan</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Keamanan</a></li>
+                    </ul>
                 </div>
             </div>
-
-            <div class="row">
-                <div class="col-sm-8 col-sm-offset-2">
-                    <form action="">
-                        <div class="form-group">
-                            <label for="nama">Nama</label>
-                            <input type="text" id="nama" class="form-control" placeholder="Masukkan Nama">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" class="form-control" placeholder="Masukkan Email">
-                        </div>
-                        <div class="form-group">
-                            <label for="telp">No Telp</label>
-                            <input type="tel" id="telp" class="form-control" placeholder="Masukkan No Telepon ">
-                        </div>
-
-                        <select class="form-control">
-                            <option>-- Pilih Kategori --</option>
-                            <option>Web Design</option>
-                            <option>Web Development</option>
-                        </select>
-                        <div class="form-group">
-                            <label for="pesan">Pesan</label>
-                            <textarea class="form-control" rows="10" placeholder="Masukkan Pesan"></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- akhir contact -->
-
-    <!-- footer -->
-    <footer>
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-sm-12">
-                    <p>&copy;copyright 2025 | built with <i></i> <a href=""></a>Muhammad Rizky Al-Aziz</p>
+            <div class="pt-8 border-t border-gray-200 flex flex-col md:row justify-between items-center space-y-4 md:space-y-0">
+                <p class="text-xs text-gray-400">© 2024 AndalAI. Hak cipta dilindungi undang-undang.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-brand transition"><span class="sr-only">LinkedIn</span>LinkedIn</a>
+                    <a href="#" class="text-gray-400 hover:text-brand transition"><span class="sr-only">Twitter</span>Twitter</a>
                 </div>
             </div>
         </div>
     </footer>
-    <!-- akhir footer -->
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-    <script src="js/bootstrap.min.js"></script>
-</body>
 
+</body>
 </html>
